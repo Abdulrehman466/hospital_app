@@ -290,6 +290,6 @@ flutter build ios --release
 
 ## 📞 Support
 
-Built by Zain — University of Gujrat, CS 2023–2027
-#   h o s p i t a l _ a p p  
+
+ 
  
