@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  ⚠️ REPLACE THIS FILE with your actual GoogleService-Info.plist from Firebase Console
+  Steps:
+  1. Go to https://console.firebase.google.com
+  2. Open your project → Project Settings → Your Apps → iOS app
+  3. Download GoogleService-Info.plist
+  4. Replace this file with the downloaded file
+-->
+<plist version="1.0">
+<dict>
+  <key>CLIENT_ID</key>
+  <string>YOUR_CLIENT_ID</string>
+  <key>REVERSED_CLIENT_ID</key>
+  <string>YOUR_REVERSED_CLIENT_ID</string>
+  <key>API_KEY</key>
+  <string>YOUR_API_KEY</string>
+  <key>GCM_SENDER_ID</key>
+  <string>YOUR_SENDER_ID</string>
+  <key>PLIST_VERSION</key>
+  <string>1</string>
+  <key>BUNDLE_ID</key>
+  <string>com.hospital.app</string>
+  <key>PROJECT_ID</key>
+  <string>YOUR_PROJECT_ID</string>
+  <key>STORAGE_BUCKET</key>
+  <string>YOUR_PROJECT_ID.appspot.com</string>
+  <key>IS_ADS_ENABLED</key>
+  <false/>
+  <key>IS_ANALYTICS_ENABLED</key>
+  <false/>
+  <key>IS_APPINVITE_ENABLED</key>
+  <true/>
+  <key>IS_GCM_ENABLED</key>
+  <true/>
+  <key>IS_SIGNIN_ENABLED</key>
+  <true/>
+  <key>GOOGLE_APP_ID</key>
+  <string>YOUR_IOS_APP_ID</string>
+</dict>
+</plist>

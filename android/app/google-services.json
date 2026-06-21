@@ -1,0 +1,31 @@
+{
+  "__NOTE__": "⚠️ REPLACE THIS FILE with your actual google-services.json from Firebase Console",
+  "__STEPS__": [
+    "1. Go to https://console.firebase.google.com",
+    "2. Open your project → Project Settings → Your Apps",
+    "3. Download google-services.json",
+    "4. Replace this file with the downloaded file"
+  ],
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "YOUR_PROJECT_ID",
+    "storage_bucket": "YOUR_PROJECT_ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "YOUR_ANDROID_APP_ID",
+        "android_client_info": {
+          "package_name": "com.hospital.app"
+        }
+      },
+      "api_key": [{ "current_key": "YOUR_API_KEY" }],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
